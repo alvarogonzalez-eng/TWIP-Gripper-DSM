@@ -1,0 +1,18 @@
+# Binaries
+*.iam    binary
+*.ipt    binary
+*.mp4    binary
+*.vi     binary
+*.stl    binary
+*.zip    binary
+*.pdf    binary
+*.png    binary
+*.jpg    binary
+
+# Text
+*.c      text eol=lf
+*.m      text eol=lf
+*.md     text eol=lf
+*.csv    text eol=lf
+*.cff    text eol=lf
+*.lvproj text eol=crlf

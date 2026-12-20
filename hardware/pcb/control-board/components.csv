@@ -1,0 +1,35 @@
+#,Circuit block,Designator,Category,Value / part,Package,Connection
+1,Power,C9,Capacitor,1000 uF 35 V,Radial electrolytic,+12 V input filter to PGND next to J10 (listed as C5 in bom.csv)
+1b,Stepper driver,C5,Capacitor,470 uF 35 V,Radial electrolytic,TMC2209 motor supply decoupling
+2,Power,J10,Screw terminal,2-pin terminal block,5.08 mm,12 V battery input (+12 V / PGND)
+3,Power,J9,Screw terminal,2-pin terminal block,5.08 mm,12 V supply to the myRIO (+12 V / PGND)
+4,Power,J8,Screw terminal,2-pin terminal block,5.08 mm,External 5 V regulator output
+5,NI myRIO-1900,J1,MXP connector,34-pin header (2x17),2.54 mm,myRIO MXP port A
+6,NI myRIO-1900,J2,MXP connector,34-pin header (2x17),2.54 mm,myRIO MXP port B
+7,NI myRIO-1900,J11,3-pin header,1x3 header,2.54 mm,MXP A expansion (DIO8 DIO9 DIO10)
+8,NI myRIO-1900,J12,3-pin header,1x3 header,2.54 mm,MXP A expansion (DIO5 DIO6 DIO7 / SPI)
+9,NI myRIO-1900,J13,3-pin header,1x3 header,2.54 mm,MXP A expansion (AI0 AI1 AI2)
+10,NI myRIO-1900,J17,3-pin header,1x3 header,2.54 mm,MXP B expansion (DIO3 DIO4 DIO5)
+11,Stepper driver,U1,Module,TMC2209 SilentStepStick (BOM: DRV2),16-pin module,ENABLE MS1 MS2 STEP DIR +12 V VCC
+12,Stepper driver,J3,JST connector,JST 4-pin,JST,NEMA 17 coils (2A 1A 1B 2B)
+13,Encoder motor 1,J15,JST connector,JST 4-pin,JST,ENCODER_1 (VCC ENCB_1 ENCA_1 GND)
+14,Encoder motor 1,R7,Resistor,100 Ohm,1/8 W,Series resistor on ENCB_1
+15,Encoder motor 1,R8,Resistor,100 Ohm,1/8 W,Series resistor on ENCA_1
+16,Encoder motor 1,C1,Capacitor,10 nF,0805 / THT,RC filter ENCB_1 to GND
+17,Encoder motor 1,C2,Capacitor,10 nF,0805 / THT,RC filter ENCA_1 to GND
+18,Encoder motor 1,C6,Capacitor,10 nF,0805 / THT,VCC-GND decoupling at J15
+19,Encoder motor 2,J14,JST connector,JST 4-pin,JST,ENCODER_2 (VCC ENCB_2 ENCA_2 GND)
+20,Encoder motor 2,R5,Resistor,100 Ohm,1/8 W,Series resistor on ENCB_2
+21,Encoder motor 2,R6,Resistor,100 Ohm,1/8 W,Series resistor on ENCA_2
+22,Encoder motor 2,C3,Capacitor,10 nF,0805 / THT,RC filter ENCB_2 to GND
+23,Encoder motor 2,C4,Capacitor,10 nF,0805 / THT,RC filter ENCA_2 to GND
+24,Encoder motor 2,C7,Capacitor,10 nF,0805 / THT,VCC-GND decoupling at J14
+25,Raspberry Pi serial,J5,3-pin header,1x3 header,2.54 mm,Serial port to the Raspberry Pi (TX RX GND)
+26,Raspberry Pi serial,R3,Resistor,100 Ohm,1/8 W,Series resistor on myRIO_TX
+27,Raspberry Pi serial,R4,Resistor,100 Ohm,1/8 W,Series resistor on myRIO_RX
+28,I2C IMU,J7,JST connector,JST 4-pin,JST,IMU I2C connector (VCC GND SCL SDA)
+29,I2C IMU,R1,Resistor,3.3 kOhm,1/8 W,Pull-up on SCL
+30,I2C IMU,R2,Resistor,3.3 kOhm,1/8 W,Pull-up on SDA
+31,I2C IMU,C8,Capacitor,10 nF,0805 / THT,VCC-GND decoupling at J7
+32,Actuator outputs,J16,JST connector,JST 5-pin,JST,MDD10A H-bridge (DIR_1 PWM_1 DIR_2 PWM_2 GND)
+33,Actuator outputs,J6,Screw terminal,2-pin terminal block,5.08 mm,Servo output (PWM_SERVO GND; external 5 V)

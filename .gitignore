@@ -1,0 +1,19 @@
+# LabVIEW
+*.aliases
+*.lvlps
+builds/
+
+# MATLAB
+*.asv
+*.mat
+slprj/
+
+# Autodesk Inventor
+OldVersions/
+*.lck
+
+# OS / editors
+~$*
+Thumbs.db
+desktop.ini
+.DS_Store

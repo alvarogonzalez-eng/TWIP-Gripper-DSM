@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this hardware or software, please cite it as below."
+title: "TWIP-Gripper-DSM: Open-hardware two-wheeled self-balancing robot with a decoupled lifting gripper"
+type: software
+license: CC-BY-SA-4.0
+date-released: 2026-12-19
+authors:
+  - family-names: "Cáceres Barrientos"
+    given-names: "Giancarlo"
+    affiliation: "Universidad de Ingeniería y Tecnología (UTEC)"
+  - family-names: "Gonzalez Llanos"
+    given-names: "Alvaro Valentino"
+    affiliation: "Universidad de Ingeniería y Tecnología (UTEC)"
+  - family-names: "Huamanchumo Urbina"
+    given-names: "Gabriel Alexander"
+    affiliation: "Universidad de Ingeniería y Tecnología (UTEC)"
+  - family-names: "Villalba Castro-Cuba"
+    given-names: "Joaquin Augusto"
+    affiliation: "Universidad de Ingeniería y Tecnología (UTEC)"
+keywords:
+  - self-balancing robot
+  - two-wheeled inverted pendulum
+  - LQR
+  - fuzzy gain scheduling
+  - visual servoing
+  - open-source hardware
