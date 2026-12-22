@@ -36,60 +36,21 @@ what they would tell someone starting a similar project.
 8. **Watch the battery.** Below 13.2 V the robot could not climb the ramp, and
    below 10 V the myRIO reset in the middle of a test.
 
-## Individual reflections
 
-### Giancarlo Cáceres Barrientos
 
-**What I learned:**
+## Alvaro Valentino Gonzalez Llanos
 
-> _To be written._
-
-**What frustrated me:**
-
-> _To be written._
-
-**Advice for others:**
-
-> _To be written._
-
-### Alvaro Valentino Gonzalez Llanos
-
-**What I learned:**
-
-> _To be written._
-
-**What frustrated me:**
-
-> _To be written._
-
-**Advice for others:**
-
-> _To be written._
-
-### Gabriel Alexander Huamanchumo Urbina
-
-**What I learned:**
-
-> _To be written._
-
-**What frustrated me:**
-
-> _To be written._
-
-**Advice for others:**
-
-> _To be written._
-
-### Joaquin Augusto Villalba Castro-Cuba
-
-**What I learned:**
-
-> _To be written._
-
-**What frustrated me:**
-
-> _To be written._
-
-**Advice for others:**
-
-> _To be written._
+This project taught me as much about teamwork as about engineering. We often
+struggled to deliver on time, and I am convinced that most of our conflicts
+would have been avoided if we had started earlier and met every week to bring
+our ideas together. On the technical side, building and debugging a robot that
+we designed ourselves improved my mechatronics skills, and identifying the
+plant with a grey-box model, a method I had not used before, improved my
+control skills. What frustrated me most was time. The payload version looks
+much better than the base robot, but its control results were not as good: we
+made that change in the last week and there was no time left to make the
+controller work properly. With better organisation and clearer leadership we
+could have achieved much more. My advice: plan the schedule from day one with
+internal deadlines before each deliverable, meet every week even when there is
+little to report, and freeze the hardware early, because every mechanical
+change sends the control work back to the start.
